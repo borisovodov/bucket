@@ -1,5 +1,5 @@
 {
-    "version": "0.0.40",
+    "version": "0.0.41",
     "description": "Local-first genealogy for the AI era",
     "homepage": "https://doru.family",
     "license": "MIT",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/borisovodov/doru/releases/download/v0.0.40/doru-windows-x64.zip",
-            "hash": "7e10d18f61633b66d81bc915bd9ed968bb999eb1491bda7c285ebdd63768b657"
+            "url": "https://github.com/borisovodov/doru/releases/download/v0.0.41/doru-windows-x64.zip",
+            "hash": "65fca9688a0a630fbb7459e7e7929a267fe34cd420130ef2c88fd7db8f0ec147"
         },
         "arm64": {
-            "url": "https://github.com/borisovodov/doru/releases/download/v0.0.40/doru-windows-arm64.zip",
-            "hash": "49d4dad96599c517582f6953b8fa9f44734f82017a8cc6125caa1ef96a2f2d72"
+            "url": "https://github.com/borisovodov/doru/releases/download/v0.0.41/doru-windows-arm64.zip",
+            "hash": "062a869c6897816e2277ed04b94062419d1a7b67ca59613753efb9ac1cca8da0"
         }
     },
     "shortcuts": [
