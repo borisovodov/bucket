@@ -14,7 +14,7 @@ Windows Registry Editor Version 5.00
 
 [HKEY_CURRENT_USER\Software\Doru\Capabilities]
 "ApplicationName"="Dóru"
-"ApplicationDescription"="Local-first genealogy for the AI era"
+"ApplicationDescription"="Genealogy for the AI era"
 
 [HKEY_CURRENT_USER\Software\Doru\Capabilities\FileAssociations]
 ".doru"="Doru.Tree"
