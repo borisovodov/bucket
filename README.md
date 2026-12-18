@@ -14,12 +14,16 @@ scoop install <app>
 
 | App | Description | Homepage |
 |---|---|---|
-| [doru](bucket/doru.json) | Local-first genealogy for the AI era | https://doru.family |
+| [doru](bucket/doru.json) | Genealogy for the AI era | https://doru.family |
 
 Dóru's manifest installs the portable zip from the Windows release (the
-plain app directory, no installer): no registry keys or file associations
-are created — open `.doru` files from inside the app. The app's own data
-lives in `%APPDATA%\Doru`, outside the scoop directory.
+plain app directory, no installer). File associations are optional: the
+manifest materializes `install-associations.reg` and
+`uninstall-associations.reg` for this install's path, the install notes show
+the `reg import` command for `.doru`, `.ged`, and `.gdz`, and uninstall
+removes the associations again. Without importing them, open `.doru` files
+from inside the app. The app's own data lives in `%APPDATA%\Doru`, outside
+the scoop directory.
 
 ## Updating manifests
 
