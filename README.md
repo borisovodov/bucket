@@ -1,3 +1,3 @@
 # bucket
 
-Personal Scoop bucket for my projects
+Personal Scoop bucket for my projects.
